@@ -4,9 +4,9 @@
       <h2 id="voices-title" class="h2">What the people I work with say</h2>
 
       <div class="mt-14 grid gap-10 lg:grid-cols-[8fr_4fr] lg:gap-16">
-        <figure class="quote" aria-live="polite">
+        <div class="quote" aria-live="polite">
           <Transition name="swap" mode="out-in">
-            <div :key="current.name">
+            <figure :key="current.name">
               <blockquote class="quote-text">&ldquo;{{ current.text }}&rdquo;</blockquote>
               <figcaption class="flex items-center gap-4 mt-8">
                 <span class="avatar font-display" aria-hidden="true">{{ initials(current.name) }}</span>
@@ -15,9 +15,9 @@
                   <span class="block text-sm text-ink-3">{{ current.role }}</span>
                 </span>
               </figcaption>
-            </div>
+            </figure>
           </Transition>
-        </figure>
+        </div>
 
         <div>
           <ul class="picker" aria-label="Choose a testimonial">
