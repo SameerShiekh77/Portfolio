@@ -17,6 +17,7 @@
       <SkillsSection />
       <LeadershipSection />
       <VoicesSection />
+      <GallerySection />
       <!-- <WritingSection /> -->
       <ContactSection />
     </main>
@@ -39,6 +40,7 @@ import WorkSection from '../components/sections/WorkSection.vue'
 import SkillsSection from '../components/sections/SkillsSection.vue'
 import LeadershipSection from '../components/sections/LeadershipSection.vue'
 import VoicesSection from '../components/sections/VoicesSection.vue'
+import GallerySection from '../components/sections/GallerySection.vue'
 import WritingSection from '../components/sections/WritingSection.vue'
 import ContactSection from '../components/sections/ContactSection.vue'
 import { sceneState } from '../composables/useScene'

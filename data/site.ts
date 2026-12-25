@@ -18,7 +18,8 @@ export const navLinks = [
   { id: 'work', label: 'Work' },
   { id: 'skills', label: 'Skills' },
   { id: 'leadership', label: 'Leadership' },
-  { id: 'voices', label: 'Voices' },
+  { id: 'voices', label: 'Testimonials' },
+  { id: 'gallery', label: 'Gallery' },
   // { id: 'writing', label: 'Writing' },
   { id: 'contact', label: 'Contact' },
 ] as const
