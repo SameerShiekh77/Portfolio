@@ -10,4 +10,6 @@ export const sceneState = reactive({
   /** Pointer position, -1..1 on both axes. */
   pointerX: 0,
   pointerY: 0,
+  /** True once the avatar GLB has loaded; drives its skeleton placeholder. */
+  avatarReady: false,
 })

@@ -126,10 +126,13 @@ loader.load(
     loaded = true
     loadedAt = performance.now()
     root.visible = true
+    sceneState.avatarReady = true
   },
   undefined,
-  () => {
+  (err) => {
     /* The page still works without the avatar if the model fails to load. */
+    console.error('[avatar] failed to load /models/avatar-opt.glb', err)
+    sceneState.avatarReady = true
   },
 )
 

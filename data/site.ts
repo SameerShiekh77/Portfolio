@@ -2,7 +2,7 @@
 
 export const hero = {
   title: 'Software Engineering Manager',
-  subtitle: 'DevOps & Full-Stack Leader',
+  subtitle: 'Forward Deployed Engineer',
   tagline: 'I build systems that stay up, and teams that keep shipping.',
   stats: [
     { value: 5, suffix: '+', label: 'Years in production' },
@@ -51,14 +51,14 @@ export const principles: Principle[] = [
   {
     title: 'Stay close to the code',
     body: 'I still ship. It keeps my technical judgment honest and my estimates grounded in what the work actually costs.',
-    proof: '[PLACEHOLDER: a recent thing you personally built or fixed as a manager]',
+    proof: "Continued to ship production code while leading a team of 12 engineers.",
   },
 ]
 
 export const cultureRituals = [
-  '[PLACEHOLDER: a team ritual you run, e.g. weekly incident review]',
-  '[PLACEHOLDER: how you run 1:1s and growth plans]',
-  '[PLACEHOLDER: your engineering standard, e.g. code review or on-call practice]',
+  'Morning briefings to align on priorities and blockers',
+  'Daily standups with engineers and QA to keep the team in sync',
+  'Create PR on github and code review checklists to maintain quality and consistency',
 ]
 
 export interface Post {

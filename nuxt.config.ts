@@ -23,6 +23,8 @@ export default defineNuxtConfig({
   // so the payload is inlined in the HTML instead.
   experimental: {
     payloadExtraction: false,
+    // Cross-fades state changes (e.g. the theme toggle) with the View Transitions API where supported.
+    viewTransition: true,
   },
 
   css: ['~/assets/css/fonts.css', '~/assets/css/main.css'],
@@ -80,7 +82,17 @@ export default defineNuxtConfig({
     quality: 82,
   },
 
+  // Long-lived caching for fingerprinted and static assets (HTML stays revalidated).
+  routeRules: {
+    '/_nuxt/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
+    '/fonts/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
+    '/images/**': { headers: { 'cache-control': 'public, max-age=2592000, stale-while-revalidate=86400' } },
+  },
+
   nitro: {
+    // Pre-compress every public asset at build time (.br + .gz siblings); Nitro serves Brotli to
+    // clients that accept it. Level 11 is slow to compute but free at request time.
+    compressPublicAssets: { brotli: true, gzip: true },
     prerender: {
       // On Netlify, @nuxt/image switches to the Netlify Image CDN and emits
       // /.netlify/images?... URLs. The hero image is preloaded, so that URL appears as a

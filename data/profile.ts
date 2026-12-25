@@ -25,7 +25,7 @@ export const profile = {
   whatsappHref: 'https://wa.me/923431396493',
   resumeFile: '/Muhammad-Sameer-CV.pdf',
   avatar: '/images/M-Sameer.webp',
-  availability: 'Available for hire',
+  availability: 'Available for consultation & projects',
   availabilityNote:
     'Open to full-time DevOps Manager, Sr. Software Engineer, or senior architect roles, plus fractional engineering-leadership engagements.',
   summary:
